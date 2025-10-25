@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R-Tree Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>R-Tree Visualizer</h1>
+    <div class="container">
+        <div class="left-panel">
+            <div class="controls">
+                <h2>Controls</h2>
+                <form id="add-point-form">
+                    <h3>Add Point</h3>
+                    <label for="add-x">X:</label>
+                    <input type="number" id="add-x" name="x" required>
+                    <label for="add-y">Y:</label>
+                    <input type="number" id="add-y" name="y" required>
+                    <button type="submit">Add Point</button>
+                </form>
+                <form id="delete-point-form">
+                    <h3>Delete Point</h3>
+                    <label for="delete-x">X:</label>
+                    <input type="number" id="delete-x" name="x" required>
+                    <label for="delete-y">Y:</label>
+                    <input type="number" id="delete-y" name="y" required>
+                    <button type="submit">Delete Point</button>
+                </form>
+            </div>
+        </div>
+        <div class="right-panel">
+            <div class="visualization">
+                <h2>R-Tree Visualization</h2>
+                <svg id="rtree-svg"></svg>
+            </div>
+            <div class="tree-structure">
+                <h2>Tree Structure</h2>
+                <div id="tree-container"></div>
+            </div>
+        </div>
+    </div>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

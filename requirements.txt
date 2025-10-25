@@ -1,0 +1,4 @@
+matplotlib
+imageio
+fastapi
+uvicorn[standard]
